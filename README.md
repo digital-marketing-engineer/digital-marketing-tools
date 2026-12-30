@@ -361,6 +361,14 @@ Here is a list of social media management tools along with their key features:
 - Performance Metrics Tracking
 - A/B Testing and Reporting
 
+### [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?src=github&t=tools&example=jobs)
+
+- Google Ads negative keyword checks
+- Broad, phrase and exact negative match comparisons
+- Search term report review in the browser
+- Free examples with email required for custom results
+- Optional paid offline editions
+
 ## Contributors 😍
 
 Many thanks to these contributor:
